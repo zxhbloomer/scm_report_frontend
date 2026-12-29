@@ -1,0 +1,54 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-60bfc7d6。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-60bfc7d6 的样式块；关联候选 src/component/JUserModal.vue。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.searchArea[data-v-60bfc7d6] {
+    margin-bottom: 16px
+}.searchArea>div[data-v-60bfc7d6],.searchArea[data-v-60bfc7d6] {
+    align-items: center;
+    display: flex
+}.searchArea>div[data-v-60bfc7d6]:first-child {
+    margin-right: 16px
+}.searchArea>div .label[data-v-60bfc7d6] {
+    margin-right: 6px;
+    white-space: nowrap
+}.data-area[data-v-60bfc7d6] {
+    height: 300px;
+    overflow: auto
+}.data-area ul li[data-v-60bfc7d6] {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    margin: 4px 0;
+    padding: 5px 0 5px 3px
+}.data-area ul li[data-v-60bfc7d6]:hover {
+    background-color: #eee
+}.data-area ul li .userIcon[data-v-60bfc7d6] {
+    height: 16px;
+    width: 16px
+}.data-area p[data-v-60bfc7d6] {
+    align-items: center;
+    display: flex
+}.data-area .avatar[data-v-60bfc7d6] {
+    background-image: url(icons/14af1f76bbe688e22bd987f73890c704.png);
+    background-size: 100% auto;
+    border-radius: 50%;
+    height: 24px;
+    margin-right: 6px;
+    width: 24px
+}.data-area .realname[data-v-60bfc7d6] {
+    line-height: 1;
+    margin-right: 6px
+}.data-area .username[data-v-60bfc7d6] {
+    color: #bcbcbc;
+    font-size: 12px;
+    line-height: 1
+}.ivu-page[data-v-60bfc7d6] {
+    display: flex;
+    justify-content: center
+}.ivu-page[data-v-60bfc7d6] li {
+    margin: 0 4px!important
+}

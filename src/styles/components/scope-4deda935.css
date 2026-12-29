@@ -1,0 +1,27 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-4deda935。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-4deda935 的样式块；关联候选 src/component/CheckedDictModal.vue。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.queryArea .ivu-form-item[data-v-4deda935] {
+    margin-bottom: 8px
+}.tableArea[data-v-4deda935] {
+    min-height: 486px
+}.tableArea[data-v-4deda935] thead .ivu-table-cell-with-selection {
+    display: none
+}.btnArea[data-v-4deda935] {
+    align-items: end;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 20px
+}.btnArea a[data-v-4deda935] {
+    font-size: 12px;
+    margin-left: 8px;
+    vertical-align: middle
+}.pageArea[data-v-4deda935] {
+    height: 26px;
+    margin-top: 16px
+}.pageArea .ivu-page[data-v-4deda935] {
+    float: right
+}

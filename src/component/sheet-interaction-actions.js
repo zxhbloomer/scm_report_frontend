@@ -117,20 +117,35 @@ export function scrollSheetVerticallyBy(delta) {
   const data = this.data;
   const table = this.table;
   const selector = this.selector;
-  data.scrolly(delta, function onVerticalScroll() {
+  /**
+   * 垂直滚动数据就绪后重置选区偏移、重定位编辑器并等待表格渲染。
+   * @returns {void}
+   */
+  function onVerticalScroll() {
     selector.resetBRLAreaOffset();
     data.getSelectedRect();
     positionEditorAtSelection.call(sheet);
-    table.render().then(function afterRender() {
-      setTimeout(function syncEmbeddedViews() {
+    /**
+     * 渲染完成后注册宿主同步任务。
+     * @returns {void}
+     */
+    function afterRender() {
+      /**
+       * 在旧实现固定的 15ms 延迟后更新图层、查找高亮及嵌入视图。
+       * @returns {void}
+       */
+      function syncEmbeddedViews() {
         scrollLayersWithSheet.call(sheet, parseInt(data.scroll.y, 10), true);
         sheet.findHighlight.scrollMove();
         if (sheet.fillFormView != null) sheet.fillFormView.handlePageScroll();
         if (sheet.fillFormDesign != null) sheet.fillFormDesign.handlePageScroll();
         if (sheet.UiView != null) sheet.UiView.handlePageScroll();
-      }, 15);
-    });
-  });
+      }
+      setTimeout(syncEmbeddedViews, 15);
+    }
+    table.render().then(afterRender);
+  }
+  data.scrolly(delta, onVerticalScroll);
 }
 
 /**
@@ -144,19 +159,34 @@ export function scrollSheetHorizontallyBy(delta) {
   const data = this.data;
   const table = this.table;
   const selector = this.selector;
-  data.scrollx(delta, function onHorizontalScroll() {
+  /**
+   * 水平滚动数据就绪后重置选区偏移、重定位编辑器并等待表格渲染。
+   * @returns {void}
+   */
+  function onHorizontalScroll() {
     selector.resetBRTAreaOffset();
     positionEditorAtSelection.call(sheet);
-    table.render().then(function afterRender() {
-      setTimeout(function syncEmbeddedViews() {
+    /**
+     * 渲染完成后注册宿主同步任务。
+     * @returns {void}
+     */
+    function afterRender() {
+      /**
+       * 在旧实现固定的 15ms 延迟后更新图层、查找高亮及嵌入视图。
+       * @returns {void}
+       */
+      function syncEmbeddedViews() {
         scrollLayersWithSheet.call(sheet, parseInt(data.scroll.x, 10), false);
         sheet.findHighlight.scrollMove();
         if (sheet.fillFormView != null) sheet.fillFormView.handlePageScroll();
         if (sheet.fillFormDesign != null) sheet.fillFormDesign.handlePageScroll();
         if (sheet.UiView != null) sheet.UiView.handlePageScroll();
-      }, 15);
-    });
-  });
+      }
+      setTimeout(syncEmbeddedViews, 15);
+    }
+    table.render().then(afterRender);
+  }
+  data.scrollx(delta, onHorizontalScroll);
 }
 
 /**
@@ -190,17 +220,27 @@ export function resizeCellLayersForRow(rowIndex) {
 export function syncMergedRowHeights(rowIndex) {
   const data = this.data;
   const merges = data.merges._;
-  if (!merges) return;
+  // 保留旧实现：缺失合并集合时直接调用 forEach，让异常的宿主数据结构显式失败。
   const affectedMerges = [];
-  merges.forEach(function collectAffectedMerge(merge) {
+  /**
+   * @param {object} merge 合并区域；收集其起止行列覆盖当前行的项。
+   * @returns {void}
+   */
+  function collectAffectedMerge(merge) {
     if (rowIndex >= merge.sri && rowIndex <= merge.eri) affectedMerges.push(merge);
-  });
+  }
+  merges.forEach(collectAffectedMerge);
   if (affectedMerges.length === 0) return;
-  affectedMerges.forEach(function syncMergedCellHeight(merge) {
+  /**
+   * @param {object} merge 受影响的合并区域；同步其起点单元格的高度缓存。
+   * @returns {void}
+   */
+  function syncMergedCellHeight(merge) {
     const startRow = merge.sri;
     const startColumn = merge.sci;
     data.rows._[startRow].cells[startColumn].height = data.cellRect(startRow, startColumn).height;
-  });
+  }
+  affectedMerges.forEach(syncMergedCellHeight);
 }
 
 /**

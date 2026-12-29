@@ -1,0 +1,47 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-8ee84d12。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-8ee84d12 的样式块；关联候选 src/component/BindDb.vue。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.BindDb-wrap[data-v-8ee84d12] .ivu-select-dropdown {
+    max-width: 177px!important
+}.BindDb-wrap .item[data-v-8ee84d12] {
+    align-items: center;
+    border-bottom: 1px solid #dbdde1;
+    display: flex;
+    list-style: none;
+    padding: 6px 4px
+}.BindDb-wrap .item[data-v-8ee84d12]:last-child {
+    border-bottom: none;
+    margin-bottom: 0
+}.BindDb-wrap .item[data-v-8ee84d12]:nth-child(2n) {
+    background-color: hsla(0,0%,97%,.8)
+}.BindDb-wrap .item .ivu-select[data-v-8ee84d12]:first-child {
+    margin-bottom: 5px
+}.BindDb-wrap .item .left[data-v-8ee84d12] {
+    flex: 1;
+    margin-right: 8px
+}.BindDb-wrap .item .left[data-v-8ee84d12] .ivu-select-item {
+    max-width: 100%;
+    overflow: hidden;
+    padding-left: 8px;
+    padding-right: 0;
+    text-overflow: ellipsis;
+    white-space: nowrap
+}.BindDb-wrap .item .right[data-v-8ee84d12] {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 24px
+}.BindDb-wrap .item .right svg[data-v-8ee84d12] {
+    color: #abaaaa;
+    cursor: pointer;
+    height: 21px;
+    transition: color .3s ease;
+    width: 21px
+}.BindDb-wrap .item .right svg[data-v-8ee84d12]:hover {
+    color: #515a6e
+}.BindDb-wrap .item .right svg[data-v-8ee84d12]:first-child {
+    margin-bottom: 6px
+}

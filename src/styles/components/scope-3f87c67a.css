@@ -1,0 +1,51 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-3f87c67a。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-3f87c67a 的样式块；关联候选 src/component/text-editor.js。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.TextEditor-wrap[data-v-3f87c67a] {
+    border: 1px solid #e0e2e4;
+    border-bottom: none;
+    height: 25px;
+    position: relative
+}.TextEditor-wrap .bar-label[data-v-3f87c67a] {
+    background: #f5f6f7;
+    border: 0;
+    border-right: 1px solid #e0e2e4;
+    box-sizing: border-box;
+    color: #777;
+    display: inline-block;
+    font-size: 12px;
+    height: 100%;
+    line-height: inherit;
+    overflow: hidden;
+    text-align: center;
+    text-overflow: ellipsis;
+    user-select: none;
+    white-space: nowrap;
+    width: 50px
+}.TextEditor-wrap .bar-label[data-v-3f87c67a]:focus {
+    outline: none
+}.TextEditor-wrap textarea[data-v-3f87c67a] {
+    background: #fff;
+    border: none;
+    box-sizing: content-box;
+    display: block;
+    font-size: 14px;
+    height: calc(100% - 8px);
+    left: 50px;
+    line-break: anywhere;
+    line-height: 16px;
+    outline: none;
+    overflow: hidden auto;
+    overflow-wrap: break-word;
+    padding: 4px 8px;
+    position: absolute;
+    resize: none;
+    text-decoration-skip-ink: none;
+    top: 0;
+    white-space: pre-wrap;
+    width: calc(100% - 66px);
+    word-break: break-word
+}

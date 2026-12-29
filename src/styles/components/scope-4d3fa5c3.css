@@ -1,0 +1,45 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-4d3fa5c3。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-4d3fa5c3 的样式块；关联候选 src/component/Verify.vue。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.ivu-checkbox-group[data-v-4d3fa5c3] {
+    display: flex;
+    flex-direction: column
+}.ivu-checkbox-group .ivu-checkbox-group-item[data-v-4d3fa5c3] {
+    margin-bottom: 8px
+}.modal-content[data-v-4d3fa5c3] {
+    color: #606266;
+    display: flex
+}.modal-content .left[data-v-4d3fa5c3] {
+    width: 250px
+}.modal-content .left .tip[data-v-4d3fa5c3] {
+    color: #a0a0a0;
+    font-size: 12px;
+    margin-bottom: 10px
+}.modal-content .left li[data-v-4d3fa5c3] {
+    cursor: pointer;
+    list-style: none;
+    margin-bottom: 8px
+}.modal-content .left li[data-v-4d3fa5c3]:hover {
+    color: #57a3f3
+}.modal-content .right[data-v-4d3fa5c3] {
+    flex: 1
+}.modal-content .right .box[data-v-4d3fa5c3] {
+    margin-bottom: 18px
+}.modal-content .right .box .tip[data-v-4d3fa5c3] {
+    margin-bottom: 8px
+}.modal-content .right .testBox .verifyTip[data-v-4d3fa5c3] {
+    display: none
+}.modal-content .right .testBox.success .verifyTip[data-v-4d3fa5c3] {
+    color: #67c23a;
+    display: block
+}.modal-content .right .testBox.success[data-v-4d3fa5c3] .ivu-input {
+    border-color: #67c23a
+}.modal-content .right .testBox.fail .verifyTip[data-v-4d3fa5c3] {
+    color: #f56c6c;
+    display: block
+}.modal-content .right .testBox.fail[data-v-4d3fa5c3] .ivu-input {
+    border-color: #f56c6c
+}

@@ -1,0 +1,55 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-015ccc92。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-015ccc92 的样式块；关联候选 src/jmsheet/module-622.js。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.panel-wrap[data-v-015ccc92] {
+    font-family: -apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Hiragino Sans GB,Microsoft YaHei,Helvetica Neue,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol;
+    height: 100%;
+    overflow: auto;
+    padding: 0 16px 0 8px;
+    position: relative
+}.panel-wrap[data-v-015ccc92] .ivu-input {
+    height: 28px
+}.panel-wrap[data-v-015ccc92] * {
+    font-size: 12px!important
+}.panel-wrap .emptyArea[data-v-015ccc92] {
+    display: none
+}.panel-wrap .emptyComponent[data-v-015ccc92] {
+    display: flex;
+    flex-direction: column
+}.panel-wrap .emptyComponent .emptyArea[data-v-015ccc92] {
+    align-items: center;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    padding-top: 200px
+}.panel-wrap .emptyComponent .emptyArea span[data-v-015ccc92] {
+    color: #a6a6a6
+}.panel-wrap .emptyComponent .emptyArea .emptyIcon[data-v-015ccc92] {
+    height: 70px;
+    width: 60px
+}.panel-wrap li[data-v-015ccc92] {
+    border-bottom: 1px solid #dcdee2;
+    list-style: none;
+    padding: 14px 0 10px
+}.panel-wrap li[data-v-015ccc92]:first-child {
+    padding-top: 0
+}.panel-wrap li.BindDb[data-v-015ccc92] {
+    padding-bottom: 0
+}.panel-wrap li .title[data-v-015ccc92] {
+    line-height: 32px
+}[data-v-015ccc92] .ivu-poptip-popper {
+    min-width: auto
+}[data-v-015ccc92] .ivu-poptip-popper .ivu-poptip-arrow:after {
+    border-top-color: rgba(0,0,0,.8)
+}[data-v-015ccc92] .ivu-poptip-popper .ivu-poptip-inner {
+    background-color: rgba(0,0,0,.8)
+}[data-v-015ccc92] .ivu-poptip-popper .ivu-poptip-body-content-inner {
+    color: #fff
+}[data-v-015ccc92] .ivu-poptip-popper .ivu-poptip-inner {
+    box-shadow: none
+}

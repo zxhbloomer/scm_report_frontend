@@ -1,0 +1,32 @@
+// Native copy of the literal defaults previously held in minified entry binding `he`.
+export default {
+  view: {
+    height() { return document.documentElement.clientHeight; },
+    width() { return document.documentElement.clientWidth; },
+  },
+  domain: 'http://127.0.0.1:8080/jeecg-boot',
+  showGrid: true,
+  showToolbar: true,
+  showContextmenu: true,
+  readOnly: false,
+  pdfCompress: true,
+  background: false,
+  loopBlockLineColor: '',
+  loopBlockLineDash: false,
+  printPaper: [],
+  exportDisabled: true,
+  pageSizeList: '',
+  previousPage: false,
+  row: { len: 100, height: 25 },
+  col: { len: 26, width: 100, indexWidth: 60, minWidth: 60 },
+  style: {
+    bgcolor: '#ffffff',
+    align: 'left',
+    valign: 'middle',
+    textwrap: false,
+    strike: false,
+    underline: false,
+    color: '#0a0a0a',
+    font: { name: 'Arial', size: 10, bold: false, italic: false },
+  },
+};

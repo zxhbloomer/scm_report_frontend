@@ -1,0 +1,9 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-6442ed98。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-6442ed98 的样式块；关联候选 src/component/merge-cell-modal.js。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.content .text[data-v-6442ed98] {
+    padding: 10px 0 24px
+}

@@ -1,0 +1,29 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-41cec990。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-41cec990 的样式块；关联候选 src/component/JAreaLinkageDefault.vue。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.DateDefaultVal-wrap[data-v-41cec990] {
+    display: flex
+}.DateDefaultVal-wrap[data-v-41cec990] .ivu-input {
+    border-bottom-right-radius: 0;
+    border-top-right-radius: 0
+}.DateDefaultVal-wrap .left[data-v-41cec990] {
+    flex: 1
+}.DateDefaultVal-wrap .left[data-v-41cec990] .ivu-date-picker {
+    width: 100%
+}.DateDefaultVal-wrap .right[data-v-41cec990] {
+    align-items: center;
+    border: 1px solid #dcdee2;
+    border-bottom-right-radius: 4px;
+    border-left: none;
+    border-top-right-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    height: 28px;
+    justify-content: center;
+    width: 32px
+}.DateDefaultVal-wrap .right[data-v-41cec990]:hover {
+    color: #2d8cf0
+}

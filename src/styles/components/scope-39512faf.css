@@ -1,0 +1,29 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-39512faf。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-39512faf 的样式块；关联候选 src/jmsheet/module-318.js。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.pagination[data-v-39512faf] {
+    align-items: center;
+    display: flex
+}.pagination .ivu-btn[data-v-39512faf] {
+    margin-right: 4px
+}.pagination[data-v-39512faf] .ivu-input {
+    padding-left: 0;
+    padding-right: 0;
+    text-align: center;
+    width: 35px
+}.pagination .text[data-v-39512faf] {
+    margin-left: 2px;
+    white-space: nowrap
+}.pagination .ivu-select[data-v-39512faf] {
+    margin-right: 4px
+}.pagination .ivu-select[data-v-39512faf] .ivu-select-selection .ivu-select-selected-value {
+    padding-left: 3px;
+    padding-right: 18px
+}.pagination .ivu-select[data-v-39512faf] .ivu-select-selection .ivu-select-arrow {
+    right: 2px
+}.pagination .ivu-select[data-v-39512faf] .ivu-select-item {
+    padding: 2px 0 2px 6px
+}

@@ -1,0 +1,1 @@
+'use strict'; const exported = require('../vendor/zrender-vector2.js'); module.exports = exported.default || exported;

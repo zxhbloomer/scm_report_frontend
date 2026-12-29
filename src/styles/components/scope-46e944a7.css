@@ -1,0 +1,55 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-46e944a7。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-46e944a7 的样式块；关联候选 src/component/ChooseComponent.vue。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.ivu-select-item[data-v-46e944a7] {
+    align-items: center;
+    display: flex
+}.ivu-select-item .icon[data-v-46e944a7] {
+    background-position: 50%;
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 16px;
+    margin-right: 8px;
+    width: 20px
+}.ivu-select-item .icon.input-text[data-v-46e944a7] {
+    background-image: url(icons/de79603e9b9e76e5ccfe6ba66bbca5a9.png)
+}.ivu-select-item .icon.input-textarea[data-v-46e944a7] {
+    background-image: url(icons/a895f5bcca8e0a060062db3f4a758973.png)
+}.ivu-select-item .icon.InputNumber[data-v-46e944a7] {
+    background-image: url(icons/ba56dd5a5031de2cccf9fff4f7f3c28c.png)
+}.ivu-select-item .icon.JMoney[data-v-46e944a7] {
+    background-image: url(icons/ead92ece2ae10096ba29a22210ac227d.png)
+}.ivu-select-item .icon.JRadio[data-v-46e944a7] {
+    background-image: url(icons/980ea88a541df482929d78a2840b4dc3.png)
+}.ivu-select-item .icon.JCheckbox[data-v-46e944a7] {
+    background-image: url(icons/b40fded0e835332026ad0c36d6daf91b.png)
+}.ivu-select-item .icon.JSelect[data-v-46e944a7] {
+    background-image: url(icons/103cbc39b0120f578bcc4a9decb3cd3c.png)
+}.ivu-select-item .icon.DatePicker-date[data-v-46e944a7] {
+    background-image: url(icons/aba35a0e86d3ebdfeab766eea1ec155b.png)
+}.ivu-select-item .icon.DatePicker-time[data-v-46e944a7] {
+    background-image: url(icons/accd24c00ddefae3d3196534b30df992.png)
+}.ivu-select-item .icon.TimePicker[data-v-46e944a7] {
+    background-image: url(icons/68ca9a3decf7b08f2d9d57a11043b0b4.png)
+}.ivu-select-item .icon.JSwitch[data-v-46e944a7] {
+    background-image: url(icons/d4971fde2a58df375b197040502f6a85.png)
+}.ivu-select-item .icon.JUploadImage[data-v-46e944a7] {
+    background-image: url(icons/b4d8d324a60c544726564112d4521c55.png)
+}.ivu-select-item .icon.JUploadFile[data-v-46e944a7] {
+    background-image: url(icons/ca991aa3dc9f8179675fef7858e5d8d8.png)
+}.ivu-select-item .icon.JSelectTree[data-v-46e944a7] {
+    background-image: url(icons/3c422ea1f4f50f505c0e0a0488c410af.png)
+}.ivu-select-item .icon.ColorPicker[data-v-46e944a7] {
+    background-image: url(icons/abfefca2e7df6739b5a82f81dc81dfa1.png)
+}.ivu-select-item .icon.JDepartment[data-v-46e944a7] {
+    background-image: url(icons/30cd313649636d1da96cdf81849d5353.png)
+}.ivu-select-item .icon.JAreaLinkage[data-v-46e944a7] {
+    background-image: url(icons/1609814c672fcef6c05116ba32a141ec.png)
+}.ivu-select-item .icon.JUser[data-v-46e944a7] {
+    background-image: url(icons/20ed77390cbe7a7cb74e63ec0d5c89bb.png)
+}.ivu-select-item .icon.JRole[data-v-46e944a7] {
+    background-image: url(icons/ae3e34eab36823a69d94f0f31aa54e4f.png)
+}

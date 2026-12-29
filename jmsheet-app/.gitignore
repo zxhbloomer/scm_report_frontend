@@ -1,0 +1,34 @@
+# 依赖
+/node_modules/
+
+# 构建产物（由 npm run build 生成到 dist/，根目录同名文件为本地产物）
+/dist/
+/jmsheet.js
+/jmsheet.css
+
+# 本地参考资料（独立上游仓库，不纳入版本库）
+/reference/
+
+# 本地临时工作目录（待处理 BI 代码，不纳入版本库）
+/待处理bi代码 含后端和前端混淆/
+
+# 环境变量与本地配置
+.env
+.env.local
+.env.*.local
+
+# 日志
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini

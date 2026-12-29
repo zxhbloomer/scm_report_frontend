@@ -1,4 +1,5 @@
 "use strict";
+const { getDepartmentListUrl, getDictionaryListUrl, getFormUploadUrl, getRoleListUrl, getTableDictionaryUrl, getUserListUrl } = require("../api/jmreport.js");
 __webpack_require__.d(exports, "a", function() {
     return Bn;
 });
@@ -192,7 +193,7 @@ var j = {
         reqTableDict: function() {
             var t, e, n, i, r = this;
             this.tDict_dataOrigin && this.tDict_tableName && this.tDict_valueField && this.tDict_labelField ? $http.get({
-                url: I()(t = I()(e = I()(n = I()(i = "".concat(xs.data.settings.domain, "/jmreport/form/getTableDictList?dictCode=")).call(i, this.tDict_dataOrigin, ",")).call(n, this.tDict_tableName, ",")).call(e, this.tDict_valueField, ",")).call(t, this.tDict_labelField, "&queryAll=true"),
+                url: getTableDictionaryUrl(xs.data.settings.domain, { dataOrigin: this.tDict_dataOrigin, tableName: this.tDict_tableName, valueField: this.tDict_valueField, labelField: this.tDict_labelField }),
                 success: function(t) {
                     null != t && t.length && (r.radioOptions = N()(t).call(t, function(t) {
                         var e;
@@ -211,7 +212,7 @@ var j = {
         req: function(t) {
             var e = this, n = t.dictCode;
             n && $http.get({
-                url: "".concat(xs.data.settings.domain, "/jmreport/form/getDictList"),
+                url: getDictionaryListUrl(xs.data.settings.domain),
                 data: {
                     dictCode: n,
                     queryAll: !0
@@ -390,7 +391,7 @@ var J = {
         reqTableDict: function() {
             var t, e, n, i, r = this;
             this.tDict_dataOrigin && this.tDict_tableName && this.tDict_valueField && this.tDict_labelField ? $http.get({
-                url: I()(t = I()(e = I()(n = I()(i = "".concat(xs.data.settings.domain, "/jmreport/form/getTableDictList?dictCode=")).call(i, this.tDict_dataOrigin, ",")).call(n, this.tDict_tableName, ",")).call(e, this.tDict_valueField, ",")).call(t, this.tDict_labelField, "&queryAll=true"),
+                url: getTableDictionaryUrl(xs.data.settings.domain, { dataOrigin: this.tDict_dataOrigin, tableName: this.tDict_tableName, valueField: this.tDict_valueField, labelField: this.tDict_labelField }),
                 success: function(t) {
                     null != t && t.length && (r.selectOptions = N()(t).call(t, function(t) {
                         var e;
@@ -409,7 +410,7 @@ var J = {
         req: function(t) {
             var e = this, n = t.dictCode;
             n && $http.get({
-                url: "".concat(xs.data.settings.domain, "/jmreport/form/getDictList"),
+                url: getDictionaryListUrl(xs.data.settings.domain),
                 data: {
                     dictCode: n,
                     queryAll: !0
@@ -616,7 +617,7 @@ var nt = {
         reqTableDict: function() {
             var t, e, n, i, r = this;
             this.tDict_dataOrigin && this.tDict_tableName && this.tDict_valueField && this.tDict_labelField ? $http.get({
-                url: I()(t = I()(e = I()(n = I()(i = "".concat(xs.data.settings.domain, "/jmreport/form/getTableDictList?dictCode=")).call(i, this.tDict_dataOrigin, ",")).call(n, this.tDict_tableName, ",")).call(e, this.tDict_valueField, ",")).call(t, this.tDict_labelField, "&queryAll=true"),
+                url: getTableDictionaryUrl(xs.data.settings.domain, { dataOrigin: this.tDict_dataOrigin, tableName: this.tDict_tableName, valueField: this.tDict_valueField, labelField: this.tDict_labelField }),
                 success: function(t) {
                     null != t && t.length && (r.checkboxOptions = N()(t).call(t, function(t) {
                         var e;
@@ -635,7 +636,7 @@ var nt = {
         req: function(t) {
             var e = this, n = t.dictCode;
             n && $http.get({
-                url: "".concat(xs.data.settings.domain, "/jmreport/form/getDictList"),
+                url: getDictionaryListUrl(xs.data.settings.domain),
                 data: {
                     dictCode: n,
                     queryAll: !0
@@ -5344,7 +5345,7 @@ var Fe = {
             defaultList: [],
             imgName: "",
             uploadList: [],
-            action: "".concat(xs.data.settings.domain, "/jmreport/upload"),
+            action: getFormUploadUrl(xs.data.settings.domain),
             headers: {
                 token: token,
                 "x-access-token": token,
@@ -5570,7 +5571,7 @@ var je = {
             defaultList: [],
             imgName: "",
             uploadList: [],
-            action: "".concat(xs.data.settings.domain, "/jmreport/upload"),
+            action: getFormUploadUrl(xs.data.settings.domain),
             headers: {
                 token: token,
                 "x-access-token": token,
@@ -5821,7 +5822,7 @@ var je = {
         req: function(t) {
             var e = this, n = t.ids;
             $http.get({
-                url: "".concat(xs.data.settings.domain, "/jmreport/form/getRoleList"),
+                url: getRoleListUrl(xs.data.settings.domain),
                 data: {
                     queryAll: !0,
                     apiUrl: this.apiUrl,
@@ -6023,7 +6024,7 @@ var je = {
         req: function(t) {
             var e = this, n = t.ids;
             $http.get({
-                url: "".concat(xs.data.settings.domain, "/jmreport/form/getUserList"),
+                url: getUserListUrl(xs.data.settings.domain),
                 data: {
                     queryAll: !0,
                     apiUrl: this.apiUrl,
@@ -6243,7 +6244,7 @@ var en = {
             this.pageTip.show = !0;
             var n = this;
             $http.get({
-                url: "".concat(xs.data.settings.domain, "/jmreport/form/getDepartmentList"),
+                url: getDepartmentListUrl(xs.data.settings.domain),
                 data: {
                     apiUrl: this.apiUrl,
                     departName: S()(t = this.searchVal).call(t),
@@ -6275,7 +6276,7 @@ var en = {
         loadData: function(t, e) {
             var n, i = this;
             $http.get({
-                url: "".concat(xs.data.settings.domain, "/jmreport/form/getDepartmentList"),
+                url: getDepartmentListUrl(xs.data.settings.domain),
                 data: {
                     apiUrl: this.apiUrl,
                     departName: S()(n = this.searchVal).call(n),
@@ -6511,7 +6512,7 @@ var on = {
         req: function(t) {
             var e = this, n = t.ids;
             $http.get({
-                url: "".concat(xs.data.settings.domain, "/jmreport/form/getDepartmentList"),
+                url: getDepartmentListUrl(xs.data.settings.domain),
                 data: {
                     queryAll: !0,
                     apiUrl: this.apiUrl,
@@ -6736,7 +6737,7 @@ var hn = {
         req: function(t) {
             var e = this, n = t.ids;
             $http.get({
-                url: "".concat(xs.data.settings.domain, "/jmreport/form/getDepartmentList"),
+                url: getDepartmentListUrl(xs.data.settings.domain),
                 data: {
                     queryAll: !0,
                     apiUrl: this.apiUrl,
@@ -6762,7 +6763,7 @@ var hn = {
                 this.selectTip.status = 0;
                 var e = this;
                 $http.get({
-                    url: "".concat(xs.data.settings.domain, "/jmreport/form/getDepartmentList"),
+                    url: getDepartmentListUrl(xs.data.settings.domain),
                     data: {
                         apiUrl: this.apiUrl,
                         parentId: ""
@@ -6793,7 +6794,7 @@ var hn = {
         loadData: function(t, e) {
             var n = this;
             $http.get({
-                url: "".concat(xs.data.settings.domain, "/jmreport/form/getDepartmentList"),
+                url: getDepartmentListUrl(xs.data.settings.domain),
                 data: {
                     apiUrl: this.apiUrl,
                     parentId: t.id

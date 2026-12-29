@@ -1,0 +1,158 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-944a48e0。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-944a48e0 的样式块；关联候选 src/jmsheet/module-318.js。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.fillForm-box[data-v-944a48e0] {
+    align-items: center;
+    background-color: #fff;
+    border-top-right-radius: 3px;
+    display: flex;
+    justify-content: center;
+    left: 0;
+    position: absolute;
+    top: 0
+}.fillForm-box[data-v-944a48e0] ::-webkit-scrollbar {
+    background-color: #f5f5f5;
+    height: 6px;
+    width: 6px
+}.fillForm-box[data-v-944a48e0] ::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 3px
+}.fillForm-box[data-v-944a48e0] ::-webkit-scrollbar-track {
+    background-color: #f5f7f9;
+    border-radius: 3px
+}.subTableBtn[data-v-944a48e0] {
+    align-items: center;
+    display: flex;
+    height: 100%;
+    position: absolute;
+    right: -60px
+}.subTableBtn .sheet-svg-icon[data-v-944a48e0] {
+    cursor: pointer;
+    height: 22px;
+    width: 22px
+}.subTableBtn .sheet-svg-icon.add[data-v-944a48e0] {
+    color: #777;
+    margin-right: 4px
+}.subTableBtn .sheet-svg-icon.del[data-v-944a48e0] {
+    color: #fc714e
+}.subTableBtn .sheet-svg-icon.disabled[data-v-944a48e0] {
+    color: #c5c8ce;
+    cursor: not-allowed;
+    pointer-events: none
+}.viewApp[data-v-944a48e0] {
+    pointer-events: auto
+}.btnArea[data-v-944a48e0] {
+    align-items: center;
+    background-color: #f5f6f7;
+    border: 1px solid #e0e2e4;
+    display: flex;
+    height: 40px;
+    justify-content: space-between;
+    padding: 0 20px;
+    position: absolute;
+    top: -40px;
+    width: 100%;
+    z-index: 100
+}.btnArea .line[data-v-944a48e0] {
+    background-color: #d6d6d6;
+    height: 28px;
+    margin: 0 16px;
+    width: 1px
+}.btnArea .ivu-btn[data-v-944a48e0] span {
+    align-items: center;
+    display: flex
+}.btnArea .ivu-btn svg[data-v-944a48e0] {
+    height: 14px;
+    margin-right: 4px;
+    width: 14px
+}.btnArea .ivu-btn svg.sheet-svg-icon-subTable_add[data-v-944a48e0] {
+    height: 16px;
+    width: 16px
+}.btnArea .ivu-btn svg.sheet-svg-icon-save[data-v-944a48e0] {
+    height: 12px;
+    width: 12px
+}.btnArea .left[data-v-944a48e0] {
+    align-items: center;
+    display: flex
+}.btnArea .left .ivu-btn[data-v-944a48e0] {
+    align-items: center;
+    display: flex;
+    margin-left: 8px
+}.btnArea .left .ivu-btn[data-v-944a48e0]:first-child {
+    margin-left: 0
+}.mainContent[data-v-944a48e0] {
+    height: calc(100% - 40px);
+    left: 0;
+    overflow: hidden;
+    pointer-events: none;
+    position: absolute;
+    top: 0;
+    width: 100%
+}.mainContent>form[data-v-944a48e0] {
+    pointer-events: auto
+}.ivu-form-item[data-v-944a48e0] {
+    height: 100%;
+    margin-bottom: 0;
+    width: 100%
+}.ivu-form-item[data-v-944a48e0] .ivu-form-item-content {
+    align-items: center;
+    display: flex;
+    height: 100%;
+    justify-content: center
+}.ivu-form-item[data-v-944a48e0] .ivu-form-item-content>:not(.ivu-radio-group,.ivu-switch) {
+    width: 100%
+}.ivu-form-item[data-v-944a48e0] .ivu-form-item-content .ivu-form-item-error-tip {
+    background-color: #ed4014;
+    border-radius: 2px;
+    color: #fff;
+    display: inline;
+    font-size: 12px;
+    left: auto;
+    padding: 2px;
+    right: 0;
+    top: 0;
+    white-space: nowrap;
+    width: auto
+}.ivu-form-item[data-v-944a48e0] .ivu-form-item-content textarea {
+    resize: none
+}.ivu-form-item .ivu-input-type-textarea[data-v-944a48e0] {
+    height: 90%
+}.ivu-form-item .ivu-input-type-textarea[data-v-944a48e0] textarea {
+    height: 100%
+}.v-transfer-dom[data-v-944a48e0] .ivu-modal {
+    height: 100%!important;
+    top: 0!important;
+    width: 100%!important
+}.v-transfer-dom[data-v-944a48e0] .ivu-modal .ivu-modal-close,.v-transfer-dom[data-v-944a48e0] .ivu-modal .ivu-modal-footer {
+    display: none
+}.v-transfer-dom[data-v-944a48e0] .ivu-modal .ivu-modal-content {
+    height: 100%
+}.v-transfer-dom[data-v-944a48e0] .ivu-modal .ivu-modal-body {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: center
+}.v-transfer-dom .modalContentArea[data-v-944a48e0] {
+    align-items: center;
+    color: #02a835;
+    display: flex;
+    font-size: 20px;
+    font-weight: 700;
+    justify-content: center;
+    margin-bottom: 30px
+}.v-transfer-dom .modalContentArea .ivu-icon[data-v-944a48e0] {
+    font-size: 30px;
+    margin-right: 12px
+}.v-transfer-dom .modalBtnArea .ivu-btn[data-v-944a48e0] {
+    margin-right: 8px
+}.v-transfer-dom .modalBtnArea .ivu-btn .continueFillIcon[data-v-944a48e0] {
+    height: 12px;
+    width: 12px
+}.v-transfer-dom .modalBtnArea .ivu-btn .closeIcon[data-v-944a48e0],.v-transfer-dom .modalBtnArea .ivu-btn .skipIcon[data-v-944a48e0] {
+    height: 14px;
+    width: 14px
+}

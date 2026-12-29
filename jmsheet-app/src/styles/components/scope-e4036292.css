@@ -1,0 +1,96 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-e4036292。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-e4036292 的样式块；关联候选 src/jmsheet/module-160.js。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.JUploadImage-wrap[data-v-e4036292] {
+    height: 100%;
+    overflow: auto
+}.JUploadImage-wrap.design[data-v-e4036292] {
+    overflow: hidden
+}.JUploadImage-wrap.single[data-v-e4036292] {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center
+}.JUploadImage-wrap.single.left[data-v-e4036292] {
+    justify-content: left
+}.JUploadImage-wrap.single.center[data-v-e4036292] {
+    justify-content: center
+}.JUploadImage-wrap.single.right[data-v-e4036292] {
+    justify-content: right
+}.JUploadImage-wrap.single .upload-list[data-v-e4036292] {
+    height: 100%;
+    width: 100%
+}.JUploadImage-wrap.single .upload-list img[data-v-e4036292] {
+    object-fit: contain
+}.JUploadImage-wrap.multiple[data-v-e4036292] {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left
+}.JUploadImage-wrap.multiple.left[data-v-e4036292] {
+    justify-content: left
+}.JUploadImage-wrap.multiple.center[data-v-e4036292] {
+    justify-content: center
+}.JUploadImage-wrap.multiple.right[data-v-e4036292] {
+    justify-content: right
+}.JUploadImage-wrap.multiple .upload-list[data-v-e4036292] {
+    margin-bottom: 4px;
+    margin-right: 4px
+}.JUploadImage-wrap>[data-v-e4036292] {
+    vertical-align: middle
+}.ivu-upload[data-v-e4036292] .ivu-upload {
+    border: none
+}.upload-list[data-v-e4036292] {
+    background: #fff;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.2);
+    display: inline-block;
+    height: 60px;
+    line-height: 60px;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    width: 60px
+}.addArea[data-v-e4036292] {
+    border: 1px dashed #dcdee2;
+    border-radius: 4px;
+    cursor: pointer;
+    height: 58px;
+    line-height: 58px;
+    width: 58px
+}.addArea[data-v-e4036292]:hover {
+    border-color: #57a3f3;
+    color: #57a3f3
+}.addArea.disabled[data-v-e4036292] {
+    background-color: #f7f7f7;
+    border-color: #dcdee2;
+    color: #c5c8ce;
+    cursor: not-allowed
+}.addArea span[data-v-e4036292] {
+    font-size: 20px
+}.upload-list img[data-v-e4036292] {
+    height: 100%;
+    object-fit: cover;
+    width: 100%
+}.upload-list-cover[data-v-e4036292] {
+    align-items: center;
+    background: rgba(0,0,0,.6);
+    bottom: 0;
+    display: none;
+    justify-content: center;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0
+}.upload-list:hover .upload-list-cover[data-v-e4036292] {
+    display: flex
+}.upload-list-cover i[data-v-e4036292] {
+    color: #fff;
+    cursor: pointer;
+    font-size: 20px;
+    margin: 0 2px
+}

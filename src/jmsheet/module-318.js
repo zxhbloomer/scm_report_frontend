@@ -1,4 +1,5 @@
 "use strict";
+const { getFormSubmitUrl, getRepeatCheckBaseUrl } = require("../api/jmreport.js");
 var i = require("./module-11.js"), r = ()=>i && i.__esModule ? i.default : i, a = require("./module-29.js"), o = ()=>a && a.__esModule ? a.default : a, s = require("./module-30.js"), l = ()=>s && s.__esModule ? s.default : s, c = require("./module-31.js"), u = ()=>c && c.__esModule ? c.default : c, A = require("./module-39.js"), h = ()=>A && A.__esModule ? A.default : A, d = require("./module-40.js"), f = ()=>d && d.__esModule ? d.default : d, p = require("./module-37.js"), g = ()=>p && p.__esModule ? p.default : p, v = require("./module-42.js"), m = ()=>v && v.__esModule ? v.default : v, y = require("./module-49.js"), w = ()=>y && y.__esModule ? y.default : y, b = require("./module-50.js"), x = ()=>b && b.__esModule ? b.default : b, B = require("./module-35.js"), C = ()=>B && B.__esModule ? B.default : B, _ = require("./module-19.js"), S = ()=>_ && _.__esModule ? _.default : _, k = require("./module-16.js"), I = ()=>k && k.__esModule ? k.default : k, L = require("./module-28.js"), M = ()=>L && L.__esModule ? L.default : L, T = require("./module-326.js"), D = ()=>T && T.__esModule ? T.default : T, F = require("./module-7.js"), E = ()=>F && F.__esModule ? F.default : F, O = require("./module-44.js"), P = ()=>O && O.__esModule ? O.default : O, N = require("./module-4.js"), U = ()=>N && N.__esModule ? N.default : N, Q = require("./module-21.js"), R = ()=>Q && Q.__esModule ? Q.default : Q, H = require("./module-24.js"), j = ()=>H && H.__esModule ? H.default : H, z = require("./module-41.js"), V = ()=>z && z.__esModule ? z.default : z, G = require("./module-9.js"), W = ()=>G && G.__esModule ? G.default : G, K = require("./module-25.js"), q = ()=>K && K.__esModule ? K.default : K, X = require("./module-77.js"), Y = ()=>X && X.__esModule ? X.default : X, J = require("./module-34.js"), Z = ()=>J && J.__esModule ? J.default : J, $ = require("./module-46.js"), tt = ()=>$ && $.__esModule ? $.default : $, et = require("./module-36.js"), nt = ()=>et && et.__esModule ? et.default : et, it = require("./module-52.js"), rt = ()=>it && it.__esModule ? it.default : it, at = require("./module-26.js"), ot = ()=>at && at.__esModule ? at.default : at, st = require("./module-304.js"), lt = ()=>st && st.__esModule ? st.default : st, ct = require("./module-101.js"), ut = ()=>ct && ct.__esModule ? ct.default : ct, At = require("../component/sheet-viewport.js"), ht = require("./module-58.js"), dt = (require("./module-45.js"), require("./module-156.js")), ft = ()=>dt && dt.__esModule ? dt.default : dt, pt = require("./module-319.js"), gt = require("./module-211.js"), vt = require("./module-154.js");
 var mt = function(t, e, n) {
     (void 0 !== n && !Object(vt.a)(t[e], n) || void 0 === n && !(e in t)) && Object(gt.a)(t, e, n);
@@ -580,7 +581,7 @@ var pe = {}, ge = !1, ve = {}, me = {
                         var I = n, L = function(e, n, i) {
                             var r, a, o, s = t.field;
                             t.recordIndex && (s = t.originField);
-                            var l = U()(r = U()(a = U()(o = "".concat(xs.data.settings.domain, "/jmreport/form/repeat/check/")).call(o, configId, "/")).call(a, s, "/")).call(r, n), c = xs.data.queryFormSetting;
+                            var l = getRepeatCheckBaseUrl(xs.data.settings.domain, configId, s, n), c = xs.data.queryFormSetting;
                             if (null == c ? void 0 : c.useQueryForm) t.recordIndex ? l += "?dataId=".concat(t.recordIndex) : l += "?dataId=".concat(c.idValue);
                             else if ("edit" === I.getPageMode) if (t.recordIndex) l += "?dataId=".concat(t.recordIndex);
                             else {
@@ -1050,7 +1051,7 @@ var pe = {}, ge = !1, ve = {}, me = {
                             } else delete r.delIds;
                             t.saveloading = !0;
                             $http.post({
-                                url: "".concat(xs.data.settings.domain, "/jmreport/form/submit"),
+                                url: getFormSubmitUrl(xs.data.settings.domain),
                                 contentType: "json",
                                 data: {
                                     reportId: configId,

@@ -1,0 +1,28 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-421bce1e。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-421bce1e 的样式块；关联候选 src/component/JRoleModal.vue。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.ivu-input-type-text[data-v-421bce1e] {
+    margin-bottom: 16px
+}.data-area[data-v-421bce1e] {
+    height: 300px;
+    overflow: auto
+}.data-area ul li[data-v-421bce1e] {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 5px 0 5px 3px
+}.data-area ul li[data-v-421bce1e]:hover {
+    background-color: #f5f5f5
+}.data-area ul li .roleIcon[data-v-421bce1e] {
+    height: 16px;
+    width: 16px
+}.ivu-page[data-v-421bce1e] {
+    display: flex;
+    justify-content: center
+}.ivu-page[data-v-421bce1e] li {
+    margin: 0 4px!important
+}

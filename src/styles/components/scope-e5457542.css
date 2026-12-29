@@ -1,0 +1,25 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-e5457542。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-e5457542 的样式块；关联候选 src/jmsheet/module-160.js。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.JCheckbox-wrap[data-v-e5457542] {
+    height: 100%;
+    overflow: auto;
+    padding: 0 4px
+}.JCheckbox-wrap.design[data-v-e5457542] {
+    overflow: hidden
+}.JCheckbox-wrap .ivu-checkbox-group[data-v-e5457542] {
+    align-items: center;
+    display: flex;
+    height: 100%
+}.JCheckbox-wrap .ivu-checkbox-group.left[data-v-e5457542] {
+    justify-content: left
+}.JCheckbox-wrap .ivu-checkbox-group.center[data-v-e5457542] {
+    justify-content: center
+}.JCheckbox-wrap .ivu-checkbox-group.right[data-v-e5457542] {
+    justify-content: right
+}.JCheckbox-wrap .ivu-checkbox-group[data-v-e5457542] .ivu-checkbox-group-item {
+    white-space: nowrap
+}

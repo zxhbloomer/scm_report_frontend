@@ -1,0 +1,319 @@
+// 原生组件元数据，保留旧版返回新对象和数组的工厂契约。
+import iconSingleLine from '../../jmsheet/module-615.js';
+import iconMultiLine from '../../jmsheet/module-616.js';
+import iconNumber from '../../jmsheet/module-617.js';
+import iconMoney from '../../jmsheet/module-618.js';
+import iconRadio from '../../jmsheet/module-619.js';
+import iconCheckbox from '../../jmsheet/module-620.js';
+import iconSelect from '../../jmsheet/module-621.js';
+
+export default function getInputComponents() {
+  return [{
+  name: "单行文本",
+  value: "input-text",
+  tag: "Input",
+  props: {
+    type: "text"
+  },
+  icon: iconSingleLine,
+  attrConfig: [{
+    title: "当前组件",
+    componentName: "ChooseComponent"
+  }, {
+    title: "默认值",
+    componentName: "DefaultVal"
+  }, {
+    title: "占位内容",
+    componentName: "Placeholder"
+  }, {
+    title: "数据绑定Key",
+    componentName: "BindKey"
+  }, {
+    title: "绑定数据库",
+    componentName: "BindDb"
+  }, {
+    title: "操作属性",
+    componentName: "OperationAttr"
+  }, {
+    title: "校验",
+    componentName: "Verify"
+  }],
+  dataConfig: {
+    pattern: "",
+    patternErrorTip: ""
+  }
+}, {
+  name: "多行文本",
+  value: "input-textarea",
+  tag: "Input",
+  props: {
+    type: "textarea"
+  },
+  icon: iconMultiLine,
+  attrConfig: [{
+    title: "当前组件",
+    componentName: "ChooseComponent"
+  }, {
+    title: "默认值",
+    componentName: "DefaultVal"
+  }, {
+    title: "占位内容",
+    componentName: "Placeholder"
+  }, {
+    title: "数据绑定Key",
+    componentName: "BindKey"
+  }, {
+    title: "绑定数据库",
+    componentName: "BindDb"
+  }, {
+    title: "操作属性",
+    componentName: "OperationAttr"
+  }, {
+    title: "校验",
+    componentName: "Verify"
+  }],
+  dataConfig: {
+    pattern: "",
+    patternErrorTip: ""
+  }
+}, {
+  name: "数字",
+  value: "InputNumber",
+  tag: "InputNumber",
+  icon: iconNumber,
+  attrConfig: [{
+    title: "当前组件",
+    componentName: "ChooseComponent"
+  }, {
+    title: "默认值",
+    componentName: "DefaultVal"
+  }, {
+    title: "占位内容",
+    componentName: "Placeholder"
+  }, {
+    title: "精度",
+    componentName: "Precision"
+  }, {
+    title: "最小值",
+    componentName: "MinValue",
+    include: ["InputNumber"]
+  }, {
+    title: "最大值",
+    componentName: "MaxValue",
+    include: ["InputNumber"]
+  }, {
+    title: "数据绑定Key",
+    componentName: "BindKey"
+  }, {
+    title: "绑定数据库",
+    componentName: "BindDb"
+  }, {
+    title: "操作属性",
+    componentName: "OperationAttr"
+  }, {
+    title: "校验",
+    componentName: "Verify"
+  }],
+  dataConfig: {
+    precision: 0,
+    isLimitMinNum: !1,
+    minNum: 0,
+    isLimitMaxNum: !1,
+    maxNum: 100
+  }
+}, {
+  name: "金额",
+  value: "JMoney",
+  tag: "JMoney",
+  icon: iconMoney,
+  attrConfig: [{
+    title: "当前组件",
+    componentName: "ChooseComponent"
+  }, {
+    title: "默认值",
+    componentName: "DefaultVal"
+  }, {
+    title: "占位内容",
+    componentName: "Placeholder"
+  }, {
+    title: "单位",
+    componentName: "Unit"
+  }, {
+    title: "精度",
+    componentName: "Precision"
+  }, {
+    title: "数据绑定Key",
+    componentName: "BindKey"
+  }, {
+    title: "绑定数据库",
+    componentName: "BindDb"
+  }, {
+    title: "操作属性",
+    componentName: "OperationAttr"
+  }, {
+    title: "校验",
+    componentName: "Verify"
+  }],
+  dataConfig: {
+    precision: 0,
+    addon: "append",
+    moenyUnit: "元"
+  }
+}, {
+  name: "单选框组",
+  value: "JRadio",
+  tag: "JRadio",
+  icon: iconRadio,
+  attrConfig: [{
+    title: "当前组件",
+    componentName: "ChooseComponent"
+  }, {
+    title: "默认值",
+    componentName: "DefaultVal"
+  }, {
+    title: "选项",
+    componentName: "Options"
+  }, {
+    title: "水平对齐",
+    componentName: "HAlign"
+  }, {
+    title: "数据绑定Key",
+    componentName: "BindKey"
+  }, {
+    title: "绑定数据库",
+    componentName: "BindDb"
+  }, {
+    title: "操作属性",
+    componentName: "OperationAttr"
+  }, {
+    title: "校验",
+    componentName: "Verify"
+  }],
+  dataConfig: {
+    dataSource: "static",
+    options: [{
+      label: "选项1",
+      value: "1"
+    }, {
+      label: "选项2",
+      value: "2"
+    }, {
+      label: "选项3",
+      value: "3"
+    }],
+    apiUrl: "",
+    dictCode: "",
+    dictName: "",
+    h_align: "left",
+    tDict_dataOrigin: "",
+    tDict_tableName: "",
+    tDict_valueField: "",
+    tDict_labelField: ""
+  }
+}, {
+  name: "多选框组",
+  value: "JCheckbox",
+  tag: "JCheckbox",
+  icon: iconCheckbox,
+  attrConfig: [{
+    title: "当前组件",
+    componentName: "ChooseComponent"
+  }, {
+    title: "默认值",
+    componentName: "DefaultVal"
+  }, {
+    title: "选项",
+    componentName: "Options"
+  }, {
+    title: "水平对齐",
+    componentName: "HAlign"
+  }, {
+    title: "数据绑定Key",
+    componentName: "BindKey"
+  }, {
+    title: "绑定数据库",
+    componentName: "BindDb"
+  }, {
+    title: "操作属性",
+    componentName: "OperationAttr"
+  }, {
+    title: "校验",
+    componentName: "Verify"
+  }],
+  dataConfig: {
+    dataSource: "static",
+    options: [{
+      label: "选项1",
+      value: "1"
+    }, {
+      label: "选项2",
+      value: "2"
+    }, {
+      label: "选项3",
+      value: "3"
+    }],
+    apiUrl: "",
+    dictCode: "",
+    dictName: "",
+    h_align: "left",
+    tDict_dataOrigin: "",
+    tDict_tableName: "",
+    tDict_valueField: "",
+    tDict_labelField: ""
+  }
+}, {
+  name: "下拉选择框",
+  value: "JSelect",
+  tag: "JSelect",
+  icon: iconSelect,
+  attrConfig: [{
+    title: "当前组件",
+    componentName: "ChooseComponent"
+  }, {
+    title: "默认值",
+    componentName: "DefaultVal"
+  }, {
+    title: "占位内容",
+    componentName: "Placeholder"
+  }, {
+    title: "是否多选",
+    componentName: "IsMultiple"
+  }, {
+    title: "选项",
+    componentName: "Options"
+  }, {
+    title: "数据绑定Key",
+    componentName: "BindKey"
+  }, {
+    title: "绑定数据库",
+    componentName: "BindDb"
+  }, {
+    title: "操作属性",
+    componentName: "OperationAttr"
+  }, {
+    title: "校验",
+    componentName: "Verify"
+  }],
+  dataConfig: {
+    dataSource: "static",
+    options: [{
+      label: "选项1",
+      value: "1"
+    }, {
+      label: "选项2",
+      value: "2"
+    }, {
+      label: "选项3",
+      value: "3"
+    }],
+    apiUrl: "",
+    dictCode: "",
+    dictName: "",
+    multiple: "",
+    tDict_dataOrigin: "",
+    tDict_tableName: "",
+    tDict_valueField: "",
+    tDict_labelField: ""
+  }
+}];
+}

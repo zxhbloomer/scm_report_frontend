@@ -1,0 +1,36 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-4613efa3。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-4613efa3 的样式块；关联候选 src/component/ComponentPanel.vue。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.ComponentPanel-wrap .category-area .category-title[data-v-4613efa3] {
+    font-size: 12px;
+    margin-bottom: 8px
+}.ComponentPanel-wrap .category-area .category-content[data-v-4613efa3] {
+    margin-bottom: 16px
+}.ComponentPanel-wrap ul[data-v-4613efa3] {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap
+}.ComponentPanel-wrap ul li[data-v-4613efa3] {
+    align-items: center;
+    border: 1px solid #f4f6fc;
+    color: #515a6e;
+    cursor: move;
+    display: flex;
+    font-size: 12px;
+    line-height: 26px;
+    list-style: none;
+    margin: 1%;
+    overflow: hidden;
+    padding: 0 4px;
+    position: relative;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 48%
+}.ComponentPanel-wrap ul li .icon[data-v-4613efa3] {
+    margin-right: 4px
+}.ComponentPanel-wrap ul li[data-v-4613efa3]:hover {
+    color: #57a3f3
+}

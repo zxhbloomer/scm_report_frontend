@@ -1,0 +1,21 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-30654828。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-30654828 的样式块；关联候选 src/component/Options.vue。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.ivu-select[data-v-30654828] {
+    margin-bottom: 16px
+}.static-options li[data-v-30654828] {
+    display: flex;
+    list-style: none;
+    margin-bottom: 8px
+}.static-options li .ivu-input-wrapper[data-v-30654828] {
+    margin-right: 8px
+}.static-options .add[data-v-30654828] {
+    color: #57a3f3;
+    cursor: pointer;
+    font-size: 12px
+}.tableDict li[data-v-30654828] {
+    margin-bottom: 6px
+}

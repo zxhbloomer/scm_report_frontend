@@ -1,0 +1,60 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-50b55444。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-50b55444 的样式块；关联候选 src/jmsheet/module-160.js。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.JRole-wrap[data-v-50b55444] {
+    height: 100%;
+    overflow: auto
+}.JRole-wrap.disabled .add[data-v-50b55444] {
+    color: #c5c8ce;
+    cursor: not-allowed!important
+}.JRole-wrap.readonly .add[data-v-50b55444] {
+    cursor: not-allowed!important
+}.JRole-wrap .checkedRole-area[data-v-50b55444] {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    height: 100%
+}.JRole-wrap .checkedRole-area li[data-v-50b55444] {
+    list-style: none;
+    padding: 3px 0
+}.JRole-wrap .checkedRole-area .add[data-v-50b55444] {
+    cursor: pointer;
+    height: 22px;
+    margin-right: 6px;
+    width: 22px
+}.JRole-wrap .checkedRole-area .item[data-v-50b55444] {
+    background-color: #f5f5f5;
+    border-radius: 12px;
+    display: flex;
+    line-height: 26px;
+    margin-right: 8px;
+    position: relative
+}.JRole-wrap .checkedRole-area .item:hover .removeIcon[data-v-50b55444] {
+    display: block
+}.JRole-wrap .checkedRole-area .item .icon[data-v-50b55444] {
+    background-color: #ececec;
+    border-radius: 50%;
+    height: 26px;
+    margin-right: 4px;
+    overflow: hidden;
+    text-align: center;
+    width: 26px
+}.JRole-wrap .checkedRole-area .item .icon .roleIcon[data-v-50b55444] {
+    height: 12px;
+    width: 12px
+}.JRole-wrap .checkedRole-area .item .roleName[data-v-50b55444] {
+    max-width: 86px;
+    overflow: hidden;
+    padding-right: 10px;
+    text-overflow: ellipsis;
+    white-space: nowrap
+}.JRole-wrap .checkedRole-area .item .removeIcon[data-v-50b55444] {
+    cursor: pointer;
+    display: none;
+    position: absolute;
+    right: -4px;
+    top: -4px
+}

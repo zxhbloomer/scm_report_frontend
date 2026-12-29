@@ -1,0 +1,42 @@
+/*!
+ * @file JimuReport 1.7.4 原始 CSS 拆分：scope-3bc261fe。
+ * @source decompile-work/raw/jmsheet.css（SHA-256 4ed9b3356e29012bb19061159c50fb205a1c94f3576ae5cf1928e4a1c2ba4925）。
+ * @note Vue 编译作用域 data-v-3bc261fe 的样式块；关联候选 src/jmsheet/module-160.js。
+ * @note 保留原始 data-v 属性与规则顺序；同一文件内保持原始顺序；跨作用域层叠需在 SFC 配对阶段实测，不代表 Vue SFC 配对已完成。
+ */
+.tipArea[data-v-3bc261fe] {
+    height: 100%;
+    position: relative;
+    width: 100%
+}.tipArea .loading[data-v-3bc261fe] {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    left: 50%;
+    position: absolute;
+    text-align: center;
+    top: 50%;
+    transform: translate(-50%,-50%)
+}.tipArea .loading span[data-v-3bc261fe] {
+    background: url(icons/eb0d4350399324d3351b6f8d2bcfa26b.gif);
+    background-size: 100% auto;
+    height: 24px;
+    width: 24px
+}.tipArea .noData[data-v-3bc261fe],.tipArea .timeout[data-v-3bc261fe] {
+    align-items: center;
+    color: var(--primary-color);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: center;
+    text-align: center
+}.tipArea .noData>img[data-v-3bc261fe],.tipArea .timeout>img[data-v-3bc261fe] {
+    max-height: 50%;
+    max-width: 50%;
+    min-height: 80px;
+    min-width: 80px
+}.tipArea .noData>p[data-v-3bc261fe],.tipArea .timeout>p[data-v-3bc261fe] {
+    line-height: 0
+}.tipArea .noData>p[data-v-3bc261fe] {
+    margin-top: -10px
+}

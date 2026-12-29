@@ -1,0 +1,11 @@
+'use strict';
+const exported = require('../vendor/echarts-barcode-ean-exports.js');
+const result = {};
+Object.defineProperty(result, '__esModule', { value: true });
+result.EAN13 = exported.EAN13;
+result.EAN8 = exported.EAN8;
+result.EAN5 = exported.EAN5;
+result.EAN2 = exported.EAN2;
+result.UPC = exported.UPC;
+result.UPCE = exported.UPCE;
+module.exports = result;
