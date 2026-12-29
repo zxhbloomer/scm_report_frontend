@@ -2855,5 +2855,3 @@ var $c = function() {
         }
     ]);
 }();
-
-export { scrollHorizNearViewportEdge, positionEditorAtSelection, activateSelectedCell, activateSelectedLayer, selectLayerForCellRendering, scrollLayersWithSheet, scrollSheetVerticallyBy, scrollSheetHorizontallyBy, resizeCellLayersForColumn, resizeCellLayersForRow, resizeSheetRowHeight, resizeSheetColumnWidth, syncMergedRowHeights } from '../component/sheet-interaction-actions.js';

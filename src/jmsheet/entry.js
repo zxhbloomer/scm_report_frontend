@@ -1519,5 +1519,3 @@ window && (window.x = window.x || {}, window.x.spreadsheet = Ee, window.x.spread
     return Object(Wt.a)(t, e);
 }, window.x.spreadsheet_xxtoken = "e3e3NcxzbUiGa53YYVXxWc8ADo5ISgQGx/gaZwERF91oAryDlivjqBv3wqRArgChupi+Y/Gg/swwGEyL0PuVFg==");
 exports.default = Fe;
-
-window.__jmInteractionActionsTest = require('./module-317.js');
