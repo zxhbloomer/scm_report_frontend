@@ -1,0 +1,12 @@
+package org.jeecg;
+
+import org.apache.commons.codec.binary.Base64;
+
+public class GetDataMain
+{
+    public static void main(String[] args)
+    {
+        String a =new String (Base64.decodeBase64("eyJBIjoiLS4tLS4tLiIsIkIiOiItLi0tLi0tIiwiQyI6Ii4tIiwiRCI6Ii0uLi4iLCJFIjoiLS4tLiIsIkYiOiItLi4iLCJHIjoiLiIsIkgiOiIuLi0uIiwiSSI6Ii0tLiIsIkoiOiIuLi4uIiwiSyI6Ii4uIiwiTCI6Ii4tLS0iLCJNIjoiLS4tIiwiTiI6Ii4tLi4iLCJPIjoiLS0iLCJQIjoiLS4iLCJRIjoiLS0tIiwiUiI6Ii4tLS4iLCJTIjoiLS0uLSIsIlQiOiIuLS4iLCJVIjoiLi4uIiwiViI6Ii0iLCJXIjoiLi4tIiwiWCI6Ii4uLi0iLCJZIjoiLi0tIiwiWiI6Ii0uLi0iLCIoIjoiLS4uLi0iLCIpIjoiLi0uLS4tIiwiLSI6Ii4uLS0uLiIsIi4iOiItLi4tLiIsIi8iOiItLS0tLSIsIjAiOiItLS0uLiIsIjEiOiItLi0tIiwiMiI6Ii0tLi4iLCIzIjoiLi0tLS0iLCI0IjoiLi4tLS0iLCI1IjoiLi4uLS0iLCI2IjoiLi4uLi0iLCI3IjoiLi4uLi4iLCI4IjoiLS4uLi4iLCI5IjoiLS0uLi4iLCJ8IjoiIyIsIj8iOiItLS0tLiJ9"));
+        System.out.println(a);
+    }
+}
