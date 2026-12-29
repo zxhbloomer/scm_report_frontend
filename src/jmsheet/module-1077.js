@@ -1,0 +1,10 @@
+var i = require("./module-23.js");
+require("./module-1078.js");
+require("./module-1083.js");
+require("./module-1084.js");
+var r = require("./module-294.js"), a = require("./module-176.js"), o = require("./module-1085.js"), s = require("./module-244.js"), l = require("./module-1086.js");
+i.registerVisual(r("radar"));
+i.registerVisual(a("radar", "circle"));
+i.registerLayout(o);
+i.registerProcessor(s("radar"));
+i.registerPreprocessor(l);

@@ -1,0 +1,1 @@
+'use strict'; const exported = require('../vendor/zrender-linked-queue.js'); module.exports = exported.default || exported;

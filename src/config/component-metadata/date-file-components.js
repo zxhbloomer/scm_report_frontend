@@ -1,0 +1,296 @@
+// 原生组件元数据，保留旧版返回新对象和数组的工厂契约。
+import iconOther from '../../jmsheet/module-112.js';
+
+export default function getDateAndFileComponents() {
+  return [{
+  name: "日期",
+  value: "DatePicker-date",
+  tag: "DatePicker",
+  attrConfig: [{
+    title: "当前组件",
+    componentName: "ChooseComponent"
+  }, {
+    title: "占位内容",
+    componentName: "Placeholder"
+  }, {
+    title: "默认值",
+    componentName: "DateDefaultVal",
+    componentProps: {
+      componentType: "DatePicker-date"
+    }
+  }, {
+    title: "格式",
+    componentName: "DateFormat"
+  }, {
+    title: "显示类型",
+    componentName: "DateShowType"
+  }, {
+    title: "数据绑定Key",
+    componentName: "BindKey"
+  }, {
+    title: "绑定数据库",
+    componentName: "BindDb"
+  }, {
+    title: "操作属性",
+    componentName: "OperationAttr"
+  }, {
+    title: "校验",
+    componentName: "Verify"
+  }],
+  dataConfig: {
+    dateFormat: "yyyy-MM-dd",
+    dateShowType: "date"
+  }
+}, {
+  name: "日期时间",
+  value: "DatePicker-time",
+  tag: "DatePicker",
+  attrConfig: [{
+    title: "当前组件",
+    componentName: "ChooseComponent"
+  }, {
+    title: "占位内容",
+    componentName: "Placeholder"
+  }, {
+    title: "默认值",
+    componentName: "DateDefaultVal",
+    componentProps: {
+      componentType: "DatePicker-time"
+    }
+  }, {
+    title: "数据绑定Key",
+    componentName: "BindKey"
+  }, {
+    title: "绑定数据库",
+    componentName: "BindDb"
+  }, {
+    title: "操作属性",
+    componentName: "OperationAttr"
+  }, {
+    title: "校验",
+    componentName: "Verify"
+  }],
+  dataConfig: {
+    dateFormat: "yyyy-MM-dd HH:mm:ss",
+    dateShowType: "datetime"
+  }
+}, {
+  name: "时间",
+  value: "TimePicker",
+  tag: "TimePicker",
+  icon: iconOther,
+  props: {
+    type: "time"
+  },
+  attrConfig: [{
+    title: "当前组件",
+    componentName: "ChooseComponent"
+  }, {
+    title: "占位内容",
+    componentName: "Placeholder"
+  }, {
+    title: "是否为范围选择",
+    componentName: "IsRangTime"
+  }, {
+    title: "默认值",
+    componentName: "TimeDefaultVal"
+  }, {
+    title: "数据绑定Key",
+    componentName: "BindKey"
+  }, {
+    title: "绑定数据库",
+    componentName: "BindDb"
+  }, {
+    title: "操作属性",
+    componentName: "OperationAttr"
+  }, {
+    title: "校验",
+    componentName: "Verify"
+  }],
+  dataConfig: {
+    isRangTime: !1,
+    timeType: "time"
+  }
+}, {
+  name: "开关",
+  value: "JSwitch",
+  tag: "JSwitch",
+  icon: iconOther,
+  props: {},
+  attrConfig: [{
+    title: "当前组件",
+    componentName: "ChooseComponent"
+  }, {
+    title: "默认值",
+    componentName: "DefaultVal"
+  }, {
+    title: "开启时的值",
+    componentName: "SwitchOpen"
+  }, {
+    title: "关闭时的值",
+    componentName: "SwitchClose"
+  }, {
+    title: "水平对齐",
+    componentName: "HAlign"
+  }, {
+    title: "数据绑定Key",
+    componentName: "BindKey"
+  }, {
+    title: "绑定数据库",
+    componentName: "BindDb"
+  }, {
+    title: "操作属性",
+    componentName: "OperationAttr"
+  }, {
+    title: "校验",
+    componentName: "Verify"
+  }],
+  dataConfig: {
+    switchOpen: "Y",
+    switchClose: "N",
+    h_align: "left"
+  }
+}, {
+  name: "颜色",
+  value: "ColorPicker",
+  tag: "ColorPicker",
+  icon: iconOther,
+  attrConfig: [{
+    title: "当前组件",
+    componentName: "ChooseComponent"
+  }, {
+    title: "默认值",
+    componentName: "ColorDefaultVal"
+  }, {
+    title: "支持透明度选择",
+    componentName: "ColorAlpha"
+  }, {
+    title: "数据绑定Key",
+    componentName: "BindKey"
+  }, {
+    title: "绑定数据库",
+    componentName: "BindDb"
+  }, {
+    title: "操作属性",
+    componentName: "OperationAttr"
+  }, {
+    title: "校验",
+    componentName: "Verify"
+  }],
+  dataConfig: {
+    alpha: !1,
+    defaultValue: ""
+  }
+}, {
+  name: "省市区",
+  value: "JAreaLinkage",
+  tag: "JAreaLinkage",
+  category: "2",
+  icon: iconOther,
+  props: {},
+  attrConfig: [{
+    title: "当前组件",
+    componentName: "ChooseComponent"
+  }, {
+    title: "占位内容",
+    componentName: "Placeholder"
+  }, {
+    title: "地区类型",
+    componentName: "AreaType"
+  }, {
+    title: "默认值",
+    componentName: "JAreaLinkageDefault"
+  }, {
+    title: "数据绑定Key",
+    componentName: "BindKey"
+  }, {
+    title: "绑定数据库",
+    componentName: "BindDb"
+  }, {
+    title: "操作属性",
+    componentName: "OperationAttr"
+  }, {
+    title: "校验",
+    componentName: "Verify"
+  }],
+  dataConfig: {
+    areaType: "region"
+  }
+}, {
+  name: "图片上传",
+  value: "JUploadImage",
+  tag: "JUploadImage",
+  category: "2",
+  icon: iconOther,
+  props: {},
+  attrConfig: [{
+    title: "当前组件",
+    componentName: "ChooseComponent"
+  }, {
+    title: "默认值",
+    componentName: "DefaultVal"
+  }, {
+    title: "最大上传数量",
+    componentName: "MaxUploadNum"
+  }, {
+    title: "允许批量上传",
+    componentName: "IsMultiple"
+  }, {
+    title: "水平对齐",
+    componentName: "HAlign"
+  }, {
+    title: "数据绑定Key",
+    componentName: "BindKey"
+  }, {
+    title: "绑定数据库",
+    componentName: "BindDb"
+  }, {
+    title: "操作属性",
+    componentName: "OperationAttr"
+  }, {
+    title: "校验",
+    componentName: "Verify"
+  }],
+  dataConfig: {
+    multiple: !1,
+    maxUploadNum: 1,
+    h_align: "left"
+  }
+}, {
+  name: "文件上传",
+  value: "JUploadFile",
+  tag: "JUploadFile",
+  category: "2",
+  icon: iconOther,
+  props: {},
+  attrConfig: [{
+    title: "当前组件",
+    componentName: "ChooseComponent"
+  }, {
+    title: "默认值",
+    componentName: "DefaultVal"
+  }, {
+    title: "最大上传数量",
+    componentName: "MaxUploadNum"
+  }, {
+    title: "允许批量上传",
+    componentName: "IsMultiple"
+  }, {
+    title: "数据绑定Key",
+    componentName: "BindKey"
+  }, {
+    title: "绑定数据库",
+    componentName: "BindDb"
+  }, {
+    title: "操作属性",
+    componentName: "OperationAttr"
+  }, {
+    title: "校验",
+    componentName: "Verify"
+  }],
+  dataConfig: {
+    multiple: !1,
+    maxUploadNum: 1
+  }
+}];
+}

@@ -1,0 +1,1 @@
+'use strict'; const exported = require('../vendor/zrender-matrix2.js'); module.exports = exported.default || exported;

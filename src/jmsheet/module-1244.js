@@ -1,0 +1,46 @@
+var i = require("./module-23.js").extendComponentModel({
+    type: "tooltip",
+    dependencies: [
+        "axisPointer"
+    ],
+    defaultOption: {
+        zlevel: 0,
+        z: 60,
+        show: !0,
+        showContent: !0,
+        trigger: "item",
+        triggerOn: "mousemove|click",
+        alwaysShowContent: !1,
+        displayMode: "single",
+        renderMode: "auto",
+        confine: !1,
+        showDelay: 0,
+        hideDelay: 100,
+        transitionDuration: .4,
+        enterable: !1,
+        backgroundColor: "rgba(50,50,50,0.7)",
+        borderColor: "#333",
+        borderRadius: 4,
+        borderWidth: 0,
+        padding: 5,
+        extraCssText: "",
+        axisPointer: {
+            type: "line",
+            axis: "auto",
+            animation: "auto",
+            animationDurationUpdate: 200,
+            animationEasingUpdate: "exponentialOut",
+            crossStyle: {
+                color: "#999",
+                width: 1,
+                type: "dashed",
+                textStyle: {}
+            }
+        },
+        textStyle: {
+            color: "#fff",
+            fontSize: 14
+        }
+    }
+});
+module.exports = i;

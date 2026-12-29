@@ -1,0 +1,3 @@
+'use strict';
+const exported = require('../vendor/zrender-text-metrics.js');
+module.exports = { DEFAULT_FONT: exported.DEFAULT_FONT, $override: exported.$override, getWidth: exported.getWidth, getBoundingRect: exported.getBoundingRect, adjustTextX: exported.adjustTextX, adjustTextY: exported.adjustTextY, calculateTextPosition: exported.calculateTextPosition, adjustTextPositionOnRect: exported.adjustTextPositionOnRect, truncateText: exported.truncateText, getLineHeight: exported.getLineHeight, measureText: exported.measureText, parsePlainText: exported.parsePlainText, parseRichText: exported.parseRichText, makeFont: exported.makeFont };

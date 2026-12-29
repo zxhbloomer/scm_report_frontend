@@ -1,0 +1,11 @@
+const groups = require('../core/formula-groups.js');
+exports.a = groups.formulaGroupMeta;
+exports.b = groups.normalFormulas;
+exports.c = groups.colorFormulas;
+exports.d = groups.conditionalFormulas;
+exports.e = groups.dateFormulas;
+exports.f = groups.databaseFormulas;
+exports.g = groups.typeCheckFormulas;
+exports.h = groups.mathFormulas;
+exports.i = groups.mergeCellTip;
+exports.j = groups.stringFormulas;
